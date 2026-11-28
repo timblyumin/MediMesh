@@ -124,7 +124,7 @@ def read_patients(
     if name is not None:
         name = name.strip()
     if name:
-        query = query.filter(models.Patient.name.contains(name))
+        query = query.filter(models.Patient.name.contains(name, autoescape=True))
     return query.order_by(models.Patient.id).offset(skip).limit(limit).all()
 
 @app.post("/patients/", response_model=schemas.Patient, status_code=status.HTTP_201_CREATED, tags=["Clinical Data"])
