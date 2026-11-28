@@ -34,6 +34,12 @@ class TestPatientSearch(unittest.TestCase):
                 patients = read_patients(name=name, db=self.db)
                 self.assertEqual([p.name for p in patients], ["Alice Smith"])
 
+    def test_search_treats_wildcards_as_literal_characters(self):
+        for name in ("%", "_", "Alice%", "Alice_"):
+            with self.subTest(name=name):
+                patients = read_patients(name=name, db=self.db)
+                self.assertEqual(patients, [])
+
     def test_blank_search_returns_all_patients(self):
         for name in (None, "", "   "):
             with self.subTest(name=name):
