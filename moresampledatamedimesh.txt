@@ -1,0 +1,223 @@
+{
+  "unit": "Emergency Department",
+  "generated_at": "2026-03-05T23:00:00",
+  "thresholds": {
+    "wait_warning": 60,
+    "wait_critical": 90,
+    "occupancy_warning": 85,
+    "occupancy_critical": 95,
+    "staffing_gap_warning": 1,
+    "staffing_gap_critical": 3
+  },
+  "hours": [
+    {
+      "time": "2026-03-05T12:00:00",
+      "forecast": false,
+      "wait": 46.6,
+      "occupancy": 68.7,
+      "volume": 37.0,
+      "staff": 10.0,
+      "pred_wait": 45.4,
+      "pred_occupancy": 69.9
+    },
+    {
+      "time": "2026-03-05T13:00:00",
+      "forecast": false,
+      "wait": 33.1,
+      "occupancy": 68.2,
+      "volume": 32.0,
+      "staff": 10.0,
+      "pred_wait": 31.3,
+      "pred_occupancy": 69.6
+    },
+    {
+      "time": "2026-03-05T14:00:00",
+      "forecast": false,
+      "wait": 22.6,
+      "occupancy": 67.0,
+      "volume": 27.0,
+      "staff": 10.0,
+      "pred_wait": 21.2,
+      "pred_occupancy": 69.4
+    },
+    {
+      "time": "2026-03-05T15:00:00",
+      "forecast": false,
+      "wait": 56.3,
+      "occupancy": 68.3,
+      "volume": 35.0,
+      "staff": 9.0,
+      "pred_wait": 57.7,
+      "pred_occupancy": 70.6
+    },
+    {
+      "time": "2026-03-05T16:00:00",
+      "forecast": false,
+      "wait": 118.7,
+      "occupancy": 70.8,
+      "volume": 50.0,
+      "staff": 9.0,
+      "pred_wait": 118.7,
+      "pred_occupancy": 73.0
+    },
+    {
+      "time": "2026-03-05T17:00:00",
+      "forecast": false,
+      "wait": 140.0,
+      "occupancy": 74.2,
+      "volume": 53.0,
+      "staff": 9.0,
+      "pred_wait": 140.6,
+      "pred_occupancy": 74.8
+    },
+    {
+      "time": "2026-03-05T18:00:00",
+      "forecast": false,
+      "wait": 94.2,
+      "occupancy": 74.6,
+      "volume": 45.0,
+      "staff": 9.0,
+      "pred_wait": 95.9,
+      "pred_occupancy": 75.2
+    },
+    {
+      "time": "2026-03-05T19:00:00",
+      "forecast": false,
+      "wait": 73.0,
+      "occupancy": 73.7,
+      "volume": 39.0,
+      "staff": 9.0,
+      "pred_wait": 70.1,
+      "pred_occupancy": 75.1
+    },
+    {
+      "time": "2026-03-05T20:00:00",
+      "forecast": false,
+      "wait": 91.2,
+      "occupancy": 75.0,
+      "volume": 39.0,
+      "staff": 8.0,
+      "pred_wait": 92.6,
+      "pred_occupancy": 76.3
+    },
+    {
+      "time": "2026-03-05T21:00:00",
+      "forecast": false,
+      "wait": 75.8,
+      "occupancy": 77.4,
+      "volume": 36.0,
+      "staff": 8.0,
+      "pred_wait": 75.7,
+      "pred_occupancy": 77.2
+    },
+    {
+      "time": "2026-03-05T22:00:00",
+      "forecast": false,
+      "wait": 20.2,
+      "occupancy": 77.9,
+      "volume": 25.0,
+      "staff": 9.0,
+      "pred_wait": 20.2,
+      "pred_occupancy": 77.8
+    },
+    {
+      "time": "2026-03-05T23:00:00",
+      "forecast": false,
+      "wait": 99.5,
+      "occupancy": 77.7,
+      "volume": 26.0,
+      "staff": 5.0,
+      "pred_wait": 101.7,
+      "pred_occupancy": 78.3
+    },
+    {
+      "time": "2026-03-06T00:00:00",
+      "forecast": true,
+      "wait": null,
+      "occupancy": null,
+      "volume": null,
+      "staff": null,
+      "pred_wait": null,
+      "pred_occupancy": null,
+      "pred_volume": 15.0,
+      "required_staff": 4,
+      "scheduled_staff": 5
+    }
+  ],
+  "alerts": [
+    {
+      "metric": "er_wait",
+      "severity": "critical",
+      "value": 118.68587673807671,
+      "threshold": 90.0,
+      "message": "Wait time 119 min, over 90",
+      "timestamp": "2026-03-05T16:00:00"
+    },
+    {
+      "metric": "er_wait",
+      "severity": "critical",
+      "value": 140.62346931216936,
+      "threshold": 90.0,
+      "message": "Wait time 141 min, over 90",
+      "timestamp": "2026-03-05T17:00:00"
+    },
+    {
+      "metric": "er_wait",
+      "severity": "critical",
+      "value": 95.85113446368445,
+      "threshold": 90.0,
+      "message": "Wait time 96 min, over 90",
+      "timestamp": "2026-03-05T18:00:00"
+    },
+    {
+      "metric": "er_wait",
+      "severity": "warning",
+      "value": 70.12292805527808,
+      "threshold": 60.0,
+      "message": "Wait time 70 min, over 60",
+      "timestamp": "2026-03-05T19:00:00"
+    },
+    {
+      "metric": "er_wait",
+      "severity": "critical",
+      "value": 92.6356776760277,
+      "threshold": 90.0,
+      "message": "Wait time 93 min, over 90",
+      "timestamp": "2026-03-05T20:00:00"
+    },
+    {
+      "metric": "er_wait",
+      "severity": "warning",
+      "value": 75.67817335257335,
+      "threshold": 60.0,
+      "message": "Wait time 76 min, over 60",
+      "timestamp": "2026-03-05T21:00:00"
+    },
+    {
+      "metric": "er_wait",
+      "severity": "critical",
+      "value": 101.74010348725345,
+      "threshold": 90.0,
+      "message": "Wait time 102 min, over 90",
+      "timestamp": "2026-03-05T23:00:00"
+    }
+  ],
+  "factors": [
+    {
+      "factor": "Patients per staff member",
+      "share": 0.994
+    },
+    {
+      "factor": "Volume 1 hour ago",
+      "share": 0.001
+    },
+    {
+      "factor": "Average volume, last 24 hours",
+      "share": 0.001
+    },
+    {
+      "factor": "Volume at this time yesterday",
+      "share": 0.001
+    }
+  ]
+}
