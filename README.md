@@ -23,6 +23,17 @@ This returns up to 10 patients in the ER with acuity 2 whose names contain `Alic
 
 Use acuity values from 1 to 5 and non-negative values for `skip` and `limit`. Invalid values return HTTP 422. Pagination defaults to `skip=0` and `limit=100`.
 
+## Update Patient Acuity
+With the API running locally, replace `1` with an existing test patient ID:
+
+```bash
+curl -X PATCH "http://localhost:8000/patients/1/acuity?new_acuity=3"
+```
+
+Pass `new_acuity` as a query parameter with an integer from 1 to 5. A successful update saves the new acuity and an audit entry, then returns `{"message":"Status updated and audited","new_acuity":3}`.
+
+Out-of-range acuity values return HTTP 422. A valid acuity value with an unknown patient ID returns HTTP 404.
+
 ## Tests
 With the project dependencies installed, run these checks from the repository root:
 
